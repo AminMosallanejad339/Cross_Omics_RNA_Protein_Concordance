@@ -6,6 +6,7 @@ authors:
     given-names: "Amin"
     affiliation: ""
 version: 1.0.0
+doi: "10.5281/zenodo.25543973"
 license: MIT
 repository-code: "https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance"
-date-released: 2026-12-23
+date-released: 2026-12-22
