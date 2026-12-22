@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+logs/*.log
+results/*
+!results/.gitkeep
+data/input/
+*.db
+*.db.tmp
+_archive/
+*.zip
+organize_project.py
+
+data/processed/*.db

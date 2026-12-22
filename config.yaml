@@ -1,0 +1,18 @@
+project:
+  name: "Cross-Omics ID Integration & Biological Concordance"
+  dataset: "CPTAC-BRCA / LinkedOmics processed matrices"
+inputs:
+  rna: "HS_CPTAC_BRCA_2018_RNA_GENE.cct"
+  protein: "HS_CPTAC_BRCA_2018_Proteome_Ratio_Norm_gene_Median.cct"
+  clinical: "HS_CPTAC_BRCA_2018_CLI.tsi"
+analysis:
+  primary_min_samples: 30
+  sensitivity_min_samples: [30, 50, 80]
+  fdr_threshold: 0.05
+  covariates:
+    - "PAM50"
+    - "ESTIMATE.TumorPurity"
+output:
+  directory: "results"
+logging:
+  directory: "logs"
