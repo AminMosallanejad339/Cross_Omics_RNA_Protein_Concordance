@@ -156,3 +156,11 @@ The database stores one row per observed value; a missing row means a missing va
 
 - Krug K. et al. Proteogenomic landscape of breast cancer tumorigenesis and targeted therapy. *Cell* 183:1436-1456 (2020).
 - Vasaikar S.V. et al. LinkedOmics: analyzing multi-omics data within and across 32 cancer types. *Nucleic Acids Research* 46:D956-D963 (2018).
+
+## Citation
+
+If you use this software, please cite version 1.0.0:
+
+Mosallanejad, A. (2026). *Cross-Omics ID Integration & Biological Concordance* (v1.0.0). GitHub. https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance/releases/tag/v1.0.0
+
+Citation metadata is provided in [CITATION.cff](CITATION.cff). A Zenodo DOI will be added here after the Zenodo archive has been created.
