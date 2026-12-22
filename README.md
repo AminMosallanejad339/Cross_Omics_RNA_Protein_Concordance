@@ -161,6 +161,8 @@ The database stores one row per observed value; a missing row means a missing va
 
 If you use this software, please cite version 1.0.0:
 
-Mosallanejad, A. (2026). *Cross-Omics ID Integration & Biological Concordance* (v1.0.0). GitHub. https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance/releases/tag/v1.0.0
+Mosallanejad, A. (2026). *Cross-Omics ID Integration & Biological Concordance* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25543973
 
-Citation metadata is provided in [CITATION.cff](CITATION.cff). A Zenodo DOI will be added here after the Zenodo archive has been created.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543973.svg)](https://doi.org/10.5281/zenodo.25543973)
+
+Citation metadata is provided in [CITATION.cff](CITATION.cff).
