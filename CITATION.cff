@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Cross-Omics ID Integration & Biological Concordance"
+authors:
+  - family-names: "Mosallanejad"
+    given-names: "Amin"
+    affiliation: ""
+version: 1.0.0
+date-released: 2026-12-23
